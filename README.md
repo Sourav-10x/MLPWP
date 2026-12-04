@@ -20,12 +20,12 @@ This repository contains all six laboratory assignments for **Machine Learning P
 
 Each assignment includes its corresponding laboratory report and implementation code.
 
-- Assignment 1 – Report and Code
-- Assignment 2 – Report and Code
-- Assignment 3 – Report and Code
-- Assignment 4 – Report and Code
-- Assignment 5 – Report and Code
-- Assignment 6 – Report and Code
+- Assignment 1 – [Report and Code](https://github.com/Sourav-10x/MLPWP/tree/main/Assignment01)
+- Assignment 2 – [Report and Code](https://github.com/Sourav-10x/MLPWP/tree/main/Assignment02)
+- Assignment 3 – [Report and Code](https://github.com/Sourav-10x/MLPWP/tree/main/Assignment03)
+- Assignment 4 – [Report and Code](https://github.com/Sourav-10x/MLPWP/tree/main/Assignment04)
+- Assignment 5 – [Report and Code](https://github.com/Sourav-10x/MLPWP/tree/main/Assignment05)
+- Assignment 6 – [Report and Code](https://github.com/Sourav-10x/MLPWP/tree/main/Assignment06)
 
 ## 🎯 Objective
 
